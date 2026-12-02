@@ -17,3 +17,4 @@ If you have a useful website to share, feel free to create a pull request or add
 
 ### Your Website Suggestions
 - **Category**: [Website Name](URL) - A brief description of the website.
+- **AI learning (Chinese)**: [Resource Planet](https://resources.packscena.com/) - A Chinese-language learning catalog with AI and programming topics; some materials link to Quark or Baidu shares and may require an account.
