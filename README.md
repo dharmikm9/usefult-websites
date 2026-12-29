@@ -16,4 +16,5 @@ A curated collection of useful websites categorized for easy navigation. Feel fr
 If you have a useful website to share, feel free to create a pull request or add it below!
 
 ### Your Website Suggestions
+- **AI Video**: [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into Hotel Lobby-style duo videos; paid generation with a limited trial.
 - **Category**: [Website Name](URL) - A brief description of the website.
