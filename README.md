@@ -16,4 +16,5 @@ A curated collection of useful websites categorized for easy navigation. Feel fr
 If you have a useful website to share, feel free to create a pull request or add it below!
 
 ### Your Website Suggestions
+- **Gaming tools**: [Eat the Earth Guide](https://www.eattheearthguide.fyi/) - Independent EN/ZH companion with a free 15-utensil calorie calculator and 20-flavor browser-local checklist.
 - **Category**: [Website Name](URL) - A brief description of the website.
